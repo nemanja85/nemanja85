@@ -19,7 +19,7 @@
 ---
 
 ## 🧑‍💻 About Me
-Results-driven **Front-End Developer** with a **BSc** in Computer Science and over several years of experience delivering high-quality web applications. Based in **Serbia**, I've collaborated with cross-functional teams across multiple companies, ranging from startups to enterprise-level organizations. I specialize in building responsive, performant, and maintainable user interfaces with a strong focus on clean code and exceptional user experience.
+Results-driven **Front-End Developer** with a **BSc** in Computer Science and 10+ years of experience delivering high-quality web applications. Based in **Serbia**, I've collaborated with cross-functional teams across multiple companies, ranging from startups to enterprise-level organizations. I specialize in building responsive, performant, and maintainable user interfaces with a strong focus on clean code and exceptional user experience.
 
 I thrive in **Agile** environments and have extensive experience working with distributed, remote teams across different time zones. I'm passionate about bridging the gap between design and technology, ensuring every pixel serves a purpose and every interaction feels intuitive.
 
@@ -39,88 +39,23 @@ I thrive in **Agile** environments and have extensive experience working with di
 ## 🛠️ Technology Stack
 
 ### 🌐 Frontend
-
 <p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-    <img src="https://skillicons.dev/icons?i=html" alt="HTML5" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" />
-  </a>
-  <a href="https://sass-lang.com/">
-    <img src="https://skillicons.dev/icons?i=sass" alt="Sass" />
-  </a>
-  <a href="https://tailwindcss.com/">
-    <img src="https://skillicons.dev/icons?i=tailwind" alt="TailwindCSS" />
-  </a>
-  <a href="https://getbootstrap.com/">
-    <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" />
-  </a>
-  <br />
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" />
-  </a>
-  <a href="https://www.typescriptlang.org/">
-    <img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" />
-  </a>
-  <a href="https://vuejs.org/">
-    <img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" />
-  </a>
-  <a href="https://reactjs.org/">
-    <img src="https://skillicons.dev/icons?i=react" alt="React" />
-  </a>
-  <a href="https://nextjs.org/">
-    <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" />
-  </a>
-  <a href="https://svelte.dev/">
-    <img src="https://skillicons.dev/icons?i=svelte" alt="Svelte" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,js,ts,vue,react,nextjs,nuxtjs,svelte,alpinejs,pinia,vite&perline=8" alt="Frontend skills" />
+</p>
+
+### 🧪 Testing
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vitest,jest,cypress" alt="Testing skills" />
 </p>
 
 ### ⚙️ Backend & Database
-
 <p align="left">
-  <a href="https://nodejs.org/">
-    <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
-  </a>
-  <a href="https://www.php.net/">
-    <img src="https://skillicons.dev/icons?i=php" alt="PHP" />
-  </a>
-  <a href="https://laravel.com/">
-    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" />
-  </a>
-  <a href="https://www.mysql.com/">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-  </a>
-  <a href="https://redis.io/">
-    <img src="https://skillicons.dev/icons?i=redis" alt="Redis" />
-  </a>
-  <a href="https://www.postgresql.org/">
-    <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,prisma,postgres,mysql,redis&perline=10" alt="Backend and database skills" />
 </p>
 
 ### 🛠️ Tools & Platforms
-
 <p align="left">
-  <a href="https://git-scm.com/">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" />
-  </a>
-  <a href="https://www.docker.com/">
-    <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
-  </a>
-  <a href="https://www.linux.org/">
-    <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
-  </a>
-  <a href="https://www.figma.com/">
-    <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
-  </a>
-    <a href="https://www.postman.com/">
-    <img src="https://skillicons.dev/icons?i=postman" alt="Postman" />
-  </a>
-  <a href="https://vitejs.dev/">
-    <img src="https://skillicons.dev/icons?i=vite" alt="Vite" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,postman,npm,pnpm,vscode&perline=12" alt="Tools and platforms" />
 </p>
 
 ---
